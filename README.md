@@ -58,7 +58,6 @@ Embedded-Camera-Tracking/
 - [ ] Hướng dẫn cài đặt môi trường.
 - [ ] Tài liệu triển khai và kết nối hệ thống.
 
-Mã nguồn Raspberry Pi 5 sẽ được cập nhật từ thiết bị thực tế để bảo đảm tính chính xác.
 
 ## 7. Mục đích repository
 
