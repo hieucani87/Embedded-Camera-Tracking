@@ -54,7 +54,7 @@ Embedded-Camera-Tracking/
 ## 6. Trạng thái mã nguồn
 
 - [x] Mã nguồn giao diện Unity.
-- [ ] Mã nguồn Python chạy trên Raspberry Pi 5.
+- [X] Mã nguồn Python chạy trên Raspberry Pi 5.
 - [ ] Hướng dẫn cài đặt môi trường.
 - [ ] Tài liệu triển khai và kết nối hệ thống.
 
